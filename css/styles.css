@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+}
+nav {
+    width: 100%;
+    height: 120px;
+    background: #fff;
+    border-bottom: 1px solid transparent;
+    box-shadow: 1px 1px 10px 0 #000;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    transition: ease-in-out 0.5s;
+}
+.first{
+    display: flex;
+    justify-content: space-between;
+    height: 120px;
+    width: 100%;
+    align-items: center;
+    padding: 0 20px;
+}
+.logo{
+    height: 120px;
+}
+.logo img{
+    height: 100%;
+    margin: auto;
+    vertical-align: top;
+}
+.links{
+    font-weight: 300;
+    transition: ease-in-out 0.5s;
+}
+.links a{
+    color: #5D6678;
+    text-decoration: none;
+    margin-left: 20px;
+}
+.introduction{
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 130px 0 20px 0;
+}
+.front{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.front div p{
+    font-weight: 100;
+    margin-top: 14px;
+    color: #5D6678;
+    text-align: center;
+}
+.front div h1{
+    font-size: 40px;
+    color: #1d273b;
+    font-weight: 300;
+    text-align: center;
+}
+.front img{
+    height: 20%;
+    vertical-align: top;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+.Seccion{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    margin: auto;
+}
+.Seccion img{
+    width: 30%;
+    margin: auto;
+}
+.div-content{
+    margin: auto;
+    width: 90%;
+}
+.div-content h2{
+    color: #1d273b;
+    font-weight: 300;
+    text-align: center;
+}
+.div-content p{
+    font-weight: 100;
+    margin: 15px 20px;
+    color: #5D6678;
+    text-align: justify;
+}
+.Seccion-Podcast{
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+.Podcast-content{
+    width: 90%;
+    margin: auto;
+    padding: 10px 0;
+}
+.Podcast-content h2{
+    font-size: 30px;
+    color: #1d273b;
+    font-weight: 300;
+    text-align: center;
+}
+.Podcast-content img{
+    display: block;
+    height: 70%;
+    width: 50%;
+    margin: auto;
+    padding: 10px;
+}
+.Podcast-content p{
+    text-align: justify;
+    color: #5D6678;
+}
+.general-content{
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 0 0;
+}
+.general-content h2{
+    font-size: 30px;
+    color: #1d273b;
+    font-weight: 300;
+    text-align: center;
+}
+.rasgos-content{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    justify-content: space-around;
+}
+.rasgo{
+    width: 29%;
+    background: #fff;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    padding: 25px 15px 30px 15px;
+    transition: 0.5s;
+}
+.rasgo:hover{
+    box-shadow: 0 4px 10px #142F43;
+}
+.rasgo h3{
+    color: #1d273b;
+    font-weight: 300;
+    text-align: center;
+    font-size: 24px;
+    margin-top: 30px;
+}
+.rasgo p{
+    text-align: center;
+    font-weight: 100;
+    color: #5D6678;
+    margin-top: 15px;
+    padding-bottom: 20px;
+}
+.Button{
+    height: 100%;
+    width: 150px;
+    text-align: center;
+}
+.Button p{
+    font-size: 18px;
+    margin: 10px 10px 10px 10px;
+    color: black;
+}
+
+#button{
+    float: right;
+    font-size: 20px;
+    margin: 20px 20px 20px 20px;
+    border-radius: 5px;
+    vertical-align: middle;
+    text-align: center;
+    color: black;
+    text-transform: capitalize;
+    box-shadow: 0 8px 32px rgb(31 222 130 / 46%);
+    background: lightpink;
+}
